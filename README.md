@@ -1,16 +1,22 @@
-## Hi there 👋
+# Lithin Joe Pathrose
 
-<!--
-**lithinjoe/lithinjoe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am studying Cyber Security and Business at HTW Berlin and hold a Bachelor's degree in Computer Applications.
 
-Here are some ideas to get you started:
+My interests include IT support, networking, information security and IT operations. I am currently developing my practical technical skills alongside my university studies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+
+- CompTIA Security+
+- CompTIA CySA+
+- ISACA Cybersecurity Fundamentals
+
+## Projects
+
+- [IT Support Lab](https://github.com/lithinjoe/IT-Support-Lab)
+- [Network Troubleshooting Lab](https://github.com/lithinjoe/Network-Troubleshooting-Lab)
+- [Python IT Automation](https://github.com/lithinjoe/Python-IT-Automation)
+- [SQL Database Project](https://github.com/lithinjoe/SQL-Database-Project)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/lithin-pathrose/)
